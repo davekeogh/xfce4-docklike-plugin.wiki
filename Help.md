@@ -10,7 +10,7 @@ Your settings file is located at `~/.config/xfce4/panel/docklike-1.rc` (or somet
 `dockSize=<int>` sets the minimum width/height (depending on orientation) of the dock regardless of the number of items open.
 
 
-## Using CSS
+## Using CSS (new-theme branch)
 The plugin now has some support for CSS to modifiy the appearance of the dock. You can set the indicator style to none to use only CSS. 
 
 Here's an example theme:
