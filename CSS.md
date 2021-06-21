@@ -1,4 +1,6 @@
-The plugin now has some support for CSS to modify the appearance of the dock. You can set the indicator style to none to use only CSS. 
+The plugin now has some support for CSS to modify the appearance of the dock. You can set the indicator style to none to use only CSS.
+
+Feel free to add your theme to this page.
 
 ## Example theme
 ```css
