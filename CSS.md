@@ -1,7 +1,6 @@
-## Using CSS
 The plugin now has some support for CSS to modify the appearance of the dock. You can set the indicator style to none to use only CSS. 
 
-Here's an example theme:
+## Example theme
 ```css
 /* 
   THIS IS ALL SUBJECT TO CHANGE
