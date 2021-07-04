@@ -8,3 +8,4 @@
 Your settings file is located at `~/.config/xfce4/panel/docklike-1.rc` (or something like that)
 
 - `dockSize=<int>` sets the minimum width/height (depending on orientation) of the dock regardless of the number of items open.
+- `showWindowCount=<bool>` will add a text label to groups showing the number of open windows if more than 2.
